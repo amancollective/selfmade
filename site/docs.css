@@ -1,0 +1,26 @@
+@font-face { font-family: 'Urbanist'; src: url('fonts/urbanist.woff2') format('woff2'); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: 'Instrument Sans'; src: url('fonts/instrument-sans.woff2') format('woff2'); font-weight: 400 700; font-display: swap; }
+:root { --bg: #160F29; --panel: #221940; --ink: #F3F0FF; --body: #C3BADF; --mute: #958BB8; --line: #33295A; --acc: #A996FF; --acc-t: #C3B6FF; --sun: #FFD166; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--body); font: 17px/1.6 'Instrument Sans', system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+a { color: var(--acc-t); text-underline-offset: 3px; }
+h1, h2 { font-family: 'Urbanist', system-ui, sans-serif; color: var(--ink); letter-spacing: -.03em; line-height: 1.05; margin: 0 0 14px; font-weight: 650; }
+h1 { font-size: clamp(36px, 5vw, 60px); max-width: 15em; }
+h2 { font-size: 28px; }
+.top { display: flex; align-items: center; justify-content: space-between; gap: 20px; max-width: 1120px; margin: 0 auto; padding: 20px 24px; }
+.top nav { display: flex; gap: 20px; flex-wrap: wrap; }
+.top nav a { color: var(--ink); text-decoration: none; font-weight: 600; }
+.logo { height: 34px; width: auto; }
+main { max-width: 1120px; margin: 0 auto; padding: 0 24px 40px; }
+.hero { padding: 30px 0 20px; }
+.hero > p { max-width: 36em; font-size: 19px; }
+.cta { display: flex; gap: 12px; flex-wrap: wrap; margin: 26px 0 34px; }
+.btn { display: inline-flex; padding: 12px 20px; border-radius: 10px; font-weight: 600; text-decoration: none; border: 1px solid #463A74; color: var(--ink); background: var(--panel); }
+.btn.primary { background: var(--acc); border-color: var(--acc); color: #160F29; }
+.shot { width: 100%; height: auto; border-radius: 16px; border: 1px solid var(--line); }
+section { margin: 40px 0; }
+ul.feats { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px 30px; }
+ul.feats b { color: var(--ink); display: block; font-family: 'Urbanist', sans-serif; font-size: 19px; }
+ol.flow { padding-left: 22px; margin: 0; } ol.flow li { margin: 6px 0; } ol.flow b { color: var(--sun); font-weight: 600; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 26px; }
+.foot { max-width: 1120px; margin: 0 auto; padding: 24px; color: var(--mute); font-size: 14px; border-top: 1px solid var(--line); }

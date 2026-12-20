@@ -1,0 +1,34 @@
+{
+  "name": "selfmade",
+  "version": "1.0.0",
+  "description": "Proposals, projects, time, invoices and a client portal for freelancers and small studios, in one app you host. An accepted proposal becomes the project, the project becomes the invoice, and each client gets one page with everything under your name.",
+  "type": "module",
+  "license": "AGPL-3.0-only",
+  "private": true,
+  "author": "Aman Dudeja (https://amandudeja.com)",
+  "homepage": "https://github.com/amancollective/selfmade",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/amancollective/selfmade.git"
+  },
+  "bugs": {
+    "url": "https://github.com/amancollective/selfmade/issues"
+  },
+  "keywords": [
+    "freelancers",
+    "invoicing",
+    "proposals",
+    "client-portal",
+    "time-tracking",
+    "self-hosted"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node --watch server.mjs",
+    "start": "node server.mjs",
+    "test": "node --test \"test/*.test.js\"",
+    "build": "node scripts/build-engine.mjs"
+  }
+}

@@ -1,0 +1,32 @@
+# Lets "Deploy to Render" set up Selfmade in a few clicks. Your data and project files are kept
+# on a disk, which needs one of Render's paid plans; make the disk bigger if you share big files.
+# After it starts, set SELFMADE_PUBLIC_URL to the address Render gives you, for the portal links.
+services:
+  - type: web
+    name: selfmade
+    runtime: node
+    plan: starter
+    buildCommand: echo "Nothing to build"
+    startCommand: node server.mjs
+    healthCheckPath: /health
+    disk:
+      name: selfmade-data
+      mountPath: /var/data
+      sizeGB: 2
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: SELFMADE_PASSWORD
+        generateValue: true
+      - key: SELFMADE_SECRET
+        generateValue: true
+      - key: SELFMADE_DATA_DIR
+        value: /var/data
+      - key: SELFMADE_TRUST_PROXY
+        value: "1"
+      - key: SELFMADE_PUBLIC_URL
+        sync: false
+      - key: SELFMADE_STRIPE_KEY
+        sync: false
+      - key: TZ
+        sync: false
